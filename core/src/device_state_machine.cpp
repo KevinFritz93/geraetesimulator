@@ -54,7 +54,7 @@ std::optional<DeviceState> nextState(DeviceState state, DeviceEvent event)
     return std::nullopt;
 }
 
-const char* toString(DeviceState state)
+const char* stateName(DeviceState state)
 {
     switch (state) {
     case DeviceState::Standby: return "Standby";

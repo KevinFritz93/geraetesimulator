@@ -32,7 +32,7 @@ enum class TransitionResult {
 std::optional<DeviceState> nextState(DeviceState state, DeviceEvent event);
 
 // Zustand als Text, z.B. für die Ausgabe in core_demo
-const char* toString(DeviceState state);
+const char* stateName(DeviceState state);
 
 // Das Gerät mit Gedächtnis: merkt sich den Zustand und schaltet nur erlaubte Übergänge
 class DeviceStateMachine {

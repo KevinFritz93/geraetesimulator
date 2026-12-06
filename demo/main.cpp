@@ -11,7 +11,7 @@ void send(core::DeviceStateMachine& machine, core::DeviceEvent event, const char
 
     std::cout << name << " -> "
               << (result == core::TransitionResult::Accepted ? "Accepted" : "Rejected")
-              << ", Zustand: " << core::toString(machine.state()) << '\n';
+              << ", Zustand: " << core::stateName(machine.state()) << '\n';
 }
 
 int main()
@@ -19,7 +19,7 @@ int main()
     std::cout << "Geraetesimulator core v" << core::version() << '\n';
 
     core::DeviceStateMachine machine;
-    std::cout << "Startzustand: " << core::toString(machine.state()) << "\n\n";
+    std::cout << "Startzustand: " << core::stateName(machine.state()) << "\n\n";
 
     send(machine, core::DeviceEvent::Start,       "Start");
     send(machine, core::DeviceEvent::Prepare,     "Prepare");
