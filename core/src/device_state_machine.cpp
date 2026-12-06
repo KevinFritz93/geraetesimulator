@@ -64,5 +64,15 @@ const char* toString(DeviceState state)
     }
     return "?";
 }
+TransitionResult DeviceStateMachine::handle(DeviceEvent event)
+{
+    const std::optional<DeviceState> next = nextState(state_, event);
 
+    if (!next) {
+        return TransitionResult::Rejected;   // verboten: state_ bleibt unverändert
+    }
+
+    state_ = *next;                          // erlaubt: neuen Zustand übernehmen
+    return TransitionResult::Accepted;
+}
 } // namespace core
