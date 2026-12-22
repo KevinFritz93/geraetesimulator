@@ -50,4 +50,3 @@ void DeviceController::acknowledge()
 {
     handleEvent(core::DeviceEvent::Acknowledge, QStringLiteral("Acknowledge"));    
 }
-// back(), start(), stop(), fault(), acknowledge(): gleiches Muster

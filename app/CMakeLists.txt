@@ -7,9 +7,9 @@ qt_add_qml_module(geraetesimulator_app
     VERSION 1.0
     QML_FILES
         Main.qml
-    SOURCES            # neu
-        device_controller.h      # neu
-        device_controller.cpp    # neu
+    SOURCES           
+        device_controller.h    
+        device_controller.cpp    
 )
 
 target_link_libraries(geraetesimulator_app
